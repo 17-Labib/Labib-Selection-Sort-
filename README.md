@@ -1,1 +1,0 @@
-# Perbandingan Algoritma
